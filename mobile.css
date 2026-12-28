@@ -1,0 +1,26 @@
+#loading { position: fixed; inset: 0; z-index: 99; display: flex; align-items: center; justify-content: center; background: #14402c; font-size: 18px; }
+#top a, #speed option[value=instant] { display: none; }
+
+/* Phone held upright: the table on top, the score panels below, the page scrolls. */
+@media (max-width: 900px) {
+  html, body { overflow: auto; height: auto; }
+  body { display: block; padding: 4px; font-size: 13px; }
+  #main { height: calc(100dvh - 8px); }
+  #side { margin-top: 12px; overflow: visible; }
+  #top { height: auto; flex-wrap: wrap; }
+  #top h2, #top .sep { display: none; }
+  #top button, #top select, #actions button { min-height: 34px; }
+  #strip { overflow-x: auto; }
+  #board { border-width: 5px; border-radius: 28px; min-height: 380px; }
+  .seat { min-width: 76px; max-width: 46vw; padding: 2px 4px; font-size: 11px; }
+  .seat .nm { font-size: 12px; }
+  #centre { max-width: 70%; }
+  .infobox { max-width: 45%; font-size: 11px; }
+  #below { flex-direction: column; align-items: stretch; flex: 0 0 auto; height: auto; }
+  #mine { max-width: 100%; overflow-x: auto; }
+  #hand { height: 112px; overflow-x: auto; overflow-y: hidden; }
+  #recent { justify-content: flex-end; }
+  #actions { height: auto; min-height: 40px; flex-wrap: wrap; }
+  #banner { max-width: 94%; min-width: 260px; }
+  .card:not(.small):not(.tiny) { width: 48px; height: 72px; margin: 2px; }
+}
